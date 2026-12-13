@@ -32,6 +32,8 @@
 
 I'm a **B.Tech Information Technology student at Techno Main Salt Lake, Kolkata (2024–2028)**, focused on building reliable, scalable backend systems and cloud-native infrastructure. My core interests lie in designing RESTful APIs, distributed and real-time systems, and automated deployment pipelines — using Node.js, Express.js, MongoDB, and TypeScript, backed by hands-on exposure to AWS, containerization, and CI/CD workflows. I've architected and deployed 10+ production-grade systems with JWT-based authentication, role-based access control, and real-time data pipelines — and solved **2700+ DSA problems** to build a strong foundation in algorithms, systems thinking, and problem-solving.
 
+[![GitHub rank](https://githubrankings.io/badge/Spandan2106.svg)](https://githubrankings.io/u/Spandan2106)
+
 🎯 **Currently open to:** SDE Roles · Backend Developer Roles · DevOps Engineer Roles · Cloud Developer Roles
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c9a7,100:0f2027&height=3&width=100%"/>
